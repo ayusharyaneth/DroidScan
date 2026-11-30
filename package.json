@@ -1,0 +1,25 @@
+{
+  "name": "droidscan-bot",
+  "version": "0.1.0",
+  "description": "Telegram-based Android APK security scanner powered by VirusTotal.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.15"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "dev": "tsx watch src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "grammy": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.0.5"
+  }
+}
